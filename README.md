@@ -1,16 +1,16 @@
-## Hi there 👋
+# ¡Hola! Soy Perla Couoh👋
 
-<!--
-**perlacouohpm25247-ui/perlacouohpm25247-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 Sobre mí
 
-Here are some ideas to get you started:
+- 🏫 Actualmente estoy estudiando en el Colegio de Estudios Cientificos y Tecnologicos del Estado de Campeche Plantel Pomuch en la especialidad
+- de Programacio.
+- 📘Estoy aprendiendo a programar en el lenguage de python y utilizar la terminal en Linux Mint.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###🔨🎒 Herramientas de mi mochila
+-**Sistemas:** Linux Mint
+-**Control de Versiones:** Git y GitHub
+-**Aprendiendo ahora:** Lógica de programación
+
+---
+*"Mi trabajo en una sola linea: deprimente"*
+
